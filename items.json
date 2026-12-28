@@ -1,4 +1,20 @@
 [
+  { "name": "あっきぃの\nラズピッピいじり2026.12",
+    "short": "ラズピ2026.12",
+    "receipt": "ラズピッピいじり2026.12",
+    "price": "400",
+    "image": "image/rpi2026-12.png",
+    "category": 0,
+    "hide": false
+  },
+  { "name": "徹底解説！あっきぃの\n自作IoT（笑）ハウス",
+    "short": "あっきぃの自作IoTハウス",
+    "receipt": "自作IoTハウス",
+    "price": "500",
+    "image": "image/iot-house.png",
+    "category": 0,
+    "hide": false
+  },
   { "name": "あっきぃの\nラズピッピいじり2026.9",
     "short": "ラズピ2026.9",
     "receipt": "ラズピッピいじり2026.9",
@@ -12,7 +28,7 @@
     "receipt": "ラズピッピいじり2026.8",
     "price": "400",
     "image": "image/rpi2026-8.png",
-    "category": 1,
+    "category": 0,
     "hide": false
   },
   { "name": "Cockpitで作る\n仮想化&コンテナ基盤入門",
@@ -28,7 +44,7 @@
     "receipt": "制服ミクアクスタ",
     "price": "1500",
     "image": "image/miku-acsta.jpg",
-    "category": 1,
+    "category": 2,
     "hide": false
   },
   { "name": "Cockpit本制服ミク\nステッカー",
@@ -39,12 +55,20 @@
     "category": 0,
     "hide": false
   },
+  { "name": "毛メダカアクリル\nキーホルダー",
+    "short": "毛メダカアクキー",
+    "receipt": "毛メダカアクリルキーホルダー",
+    "price": "500",
+    "image": "image/kemedaka-acryl-keyholder.png",
+    "category": 0,
+    "hide": false
+  },
   { "name": "あっきぃの\nラズピッピいじり2025.8",
     "short": "ラズピ2025.8",
     "receipt": "ラズピッピいじり2025.8",
     "price": "400",
     "image": "image/rpi2025-8.png",
-    "category": 0,
+    "category": 1,
     "hide": false
   },
   { "name": "令和6年最新版\nPCD8544 HATを作って遊ぶ本",
@@ -52,7 +76,7 @@
     "receipt": "PCD8544HATを作って遊ぶ本",
     "price": "400",
     "image": "image/pcd8544-hat-book.png",
-    "category": 0,
+    "category": 1,
     "hide": false
   },
   { "name": "いちばんやさしいEject\nコマンド工作の教本",
@@ -60,7 +84,7 @@
     "receipt": "いちばんやさしいEject",
     "price": "400",
     "image": "image/ichiyasa-eject.png",
-    "category": 0,
+    "category": 1,
     "hide": false
   },
   { "name": "【特価】あっきぃの\nラズピッピいじり2024.8",
@@ -68,7 +92,7 @@
     "receipt": "ラズピッピいじり2024.8",
     "price": "100",
     "image": "image/rpi2024-8.png",
-    "category": 0,
+    "category": 1,
     "hide": false
   },
   { "name": "uHAT Porter Pico",
@@ -79,20 +103,20 @@
     "category": 0,
     "hide": false
   },
-  { "name": "【技書博14】色紙(毛メダカ)",
+  { "name": "色紙(毛メダカ)",
     "short": "色紙(毛メダカ)",
     "receipt": "色紙(毛メダカ)",
     "price": "500",
     "image": "image/gishohaku14-shikishi1.png",
-    "category": 1,
+    "category": 2,
     "hide": false
   },
-  { "name": "【技書博14】色紙(ミク)",
+  { "name": "色紙(ミク)",
     "short": "色紙(ミク)",
     "receipt": "色紙(ミク)",
     "price": "500",
     "image": "image/gishohaku14-shikishi2.png",
-    "category": 1,
+    "category": 2,
     "hide": false
   }
 ]
