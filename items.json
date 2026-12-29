@@ -44,7 +44,7 @@
     "receipt": "制服ミクアクスタ",
     "price": "1500",
     "image": "image/miku-acsta.jpg",
-    "category": 2,
+    "category": 0,
     "hide": false
   },
   { "name": "Cockpit本制服ミク\nステッカー",
@@ -55,12 +55,20 @@
     "category": 0,
     "hide": false
   },
+  { "name": "毛メダカ Illustration Book Vol.1",
+    "short": "毛メダカイラスト本Vol1",
+    "receipt": "毛メダカイラスト本 Vol.1",
+    "price": "200",
+    "image": "image/kemedaka-illust-book-vol1.png",
+    "category": 2,
+    "hide": false
+  },
   { "name": "毛メダカアクリル\nキーホルダー",
     "short": "毛メダカアクキー",
     "receipt": "毛メダカアクリルキーホルダー",
     "price": "500",
     "image": "image/kemedaka-acryl-keyholder.png",
-    "category": 0,
+    "category": 2,
     "hide": false
   },
   { "name": "あっきぃの\nラズピッピいじり2025.8",
